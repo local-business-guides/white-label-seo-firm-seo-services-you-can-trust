@@ -27,6 +27,9 @@
 - [Experienced White Label Ppc for Agency Campaigns](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/experienced-white-label-ppc/): Experienced White Label Ppc can add branded campaign capacity for agencies nationwide. Check the fit for your workflow and contact our team today.
 - [White Label Ppc Reviews for Agency Buyers](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/white-label-ppc-reviews/): White Label Ppc Reviews can help agencies assess reporting, scope, and communication. Use a practical checklist, then contact our team to discuss fit.
 
+## Newsroom
+- [Agencies Can Review New White Label PPC Material in Four Formats](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/news/2026-12-08-agencies-can-review-new-white-label-ppc-material/): White Label SEO Firm - SEO Services You Can Trust has released a white label PPC guide, with a YouTube video, podcast episode and SoundCloud audio. (2026-12-08)
+
 ## Pages
 - [White Label PPC](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/): Add PPC management to your agency’s services without building an in-house campaign team. Call +16237454642.
 - [About and Contact](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/about/): About White Label SEO Firm - SEO Services You Can Trust.
@@ -34,4 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/news/rss.xml)
 - [Main resource site](https://white-label-ppc-agency.localwebsites.chatgpt.site)

@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/sitemap.xml
+Sitemap: https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-trust/news-sitemap.xml
